@@ -1,0 +1,385 @@
+.app-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--text);
+  overflow: hidden;
+}
+
+.app-header {
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  padding: 0.75rem 1rem;
+  flex-shrink: 0;
+}
+
+.app-header-content {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.app-header-content span {
+  flex: 1;
+}
+
+.theme-toggle {
+  margin-left: auto;
+}
+
+.app-header button {
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--text);
+}
+
+.app-header button:hover {
+  background: var(--code-bg);
+}
+
+.app-header span {
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+.app-main {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+/* 左侧面板 */
+.left-panel {
+  width: 20rem;
+  background: var(--bg);
+  border-right: 1px solid var(--border);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.panel-header h2 {
+  font-weight: 600;
+  color: var(--text-h);
+  font-size: 1rem;
+  margin: 0;
+}
+
+.panel-header button {
+  padding: 0.25rem;
+  border-radius: 0.25rem;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--text);
+}
+
+.panel-header button:hover {
+  background: var(--code-bg);
+}
+
+.section-label {
+  margin-bottom: 0.75rem;
+  font-size: 0.875rem;
+  color: var(--text);
+}
+
+.add-button {
+  width: 100%;
+  background: var(--accent);
+  color: white;
+  padding: 0.625rem 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.add-button:hover {
+  opacity: 0.9;
+}
+
+.document-list {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.document-item {
+  background: var(--code-bg);
+  padding: 0.625rem 0.75rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-size: 0.875rem;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: background 0.2s;
+}
+
+.document-item:hover {
+  background: var(--accent-bg);
+}
+
+.document-icon {
+  width: 1rem;
+  height: 1rem;
+  color: #10b981;
+  flex-shrink: 0;
+}
+
+.document-item span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* 中间面板 */
+.center-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.center-header {
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  padding: 1rem 1.5rem;
+  flex-shrink: 0;
+}
+
+.center-header h2 {
+  font-weight: 600;
+  color: var(--text-h);
+  font-size: 1rem;
+  margin: 0;
+}
+
+.center-content {
+  flex: 1;
+  padding: 1.5rem;
+  overflow-y: auto;
+}
+
+.content-inner {
+  max-width: 48rem;
+  margin: 0 auto;
+}
+
+.user-message {
+  text-align: right;
+  font-size: 0.875rem;
+  color: var(--text);
+  margin-bottom: 0.5rem;
+}
+
+.error-box {
+  background: #fee;
+  border: 2px solid #fcc;
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.error-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.error-text {
+  font-family: var(--mono);
+  font-size: 0.875rem;
+  color: var(--text-h);
+}
+
+.error-bg {
+  background: var(--code-bg);
+  padding: 0.75rem;
+  border-radius: 0.25rem;
+}
+
+.center-footer {
+  background: var(--bg);
+  border-top: 1px solid var(--border);
+  padding: 1rem;
+  flex-shrink: 0;
+}
+
+.input-wrapper {
+  max-width: 48rem;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.input-wrapper input {
+  flex: 1;
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 9999px;
+  padding: 0.75rem 1.5rem;
+  color: var(--text-h);
+  font-family: inherit;
+  font-size: 0.875rem;
+}
+
+.input-wrapper input::placeholder {
+  color: var(--text);
+  opacity: 0.6;
+}
+
+.input-wrapper input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.send-button {
+  background: var(--code-bg);
+  padding: 0.75rem;
+  border-radius: 9999px;
+  border: none;
+  cursor: pointer;
+  color: var(--text);
+  transition: background 0.2s;
+}
+
+.send-button:hover {
+  background: var(--accent-bg);
+}
+
+/* 右侧面板 */
+.right-panel {
+  width: 20rem;
+  background: var(--bg);
+  border-left: 1px solid var(--border);
+  padding: 1rem;
+  overflow-y: auto;
+}
+
+.config-icon-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.config-icon {
+  background: var(--accent);
+  padding: 1rem;
+  border-radius: 9999px;
+  margin-bottom: 0.5rem;
+}
+
+.config-icon svg {
+  width: 2rem;
+  height: 2rem;
+  color: white;
+}
+
+.config-label {
+  font-size: 0.875rem;
+  color: var(--text);
+}
+
+.config-list {
+  background: #fee;
+  border: 2px solid #fcc;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.config-item {
+  background: var(--bg);
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+}
+
+.config-item:hover {
+  box-shadow: var(--shadow);
+}
+
+.config-item-content {
+  display: flex;
+  align-items: start;
+  gap: 0.75rem;
+}
+
+.config-item-icon {
+  background: var(--accent-bg);
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  flex-shrink: 0;
+}
+
+.config-item-icon svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: var(--accent);
+}
+
+.config-item-text {
+  flex: 1;
+}
+
+.config-item-title {
+  font-weight: 500;
+  font-size: 0.875rem;
+  color: var(--text-h);
+  margin-bottom: 0.25rem;
+}
+
+.config-item-time {
+  font-size: 0.75rem;
+  color: var(--text);
+}
+
+.config-item-menu {
+  color: var(--text);
+  opacity: 0.6;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.config-item-menu:hover {
+  opacity: 1;
+}
+
+.svg-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.svg-icon-sm {
+  width: 1rem;
+  height: 1rem;
+}
